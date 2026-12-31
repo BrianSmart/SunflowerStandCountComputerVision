@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Sunflower Stand Count Computer Vision"
+abstract: >-
+  Python scripts and PBS job files used to prepare still images and tractor-mounted field
+  video of sunflower seedlings and to pull plant counts from object detection model output.
+type: software
+authors:
+  - family-names: DeValk
+    given-names: Emily M.
+    orcid: "https://orcid.org/0000-0003-2515-7461"
+  - family-names: Ram
+    given-names: Billy G.
+    orcid: "https://orcid.org/0000-0001-7591-0023"
+  - family-names: Sun
+    given-names: Xin
+    orcid: "https://orcid.org/0000-0002-0658-7522"
+  - family-names: Hulke
+    given-names: Brent S.
+    orcid: "https://orcid.org/0000-0001-5380-0827"
+license: MIT
+repository-code: "https://github.com/BrianSmart/SunflowerStandCountComputerVision"
+keywords:
+  - sunflower
+  - Helianthus annuus
+  - stand count
+  - object detection
+  - computer vision
+  - plant growth
+  - model testing
+preferred-citation:
+  type: unpublished
+  title: "A computer vision framework for early-stage sunflower stand count estimation"
+  authors:
+    - family-names: DeValk
+      given-names: Emily M.
+    - family-names: Ram
+      given-names: Billy G.
+    - family-names: Sun
+      given-names: Xin
+    - family-names: Hulke
+      given-names: Brent S.
+  notes: "Submitted to Agronomy Journal."

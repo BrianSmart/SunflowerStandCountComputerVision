@@ -1,0 +1,14 @@
+{
+  "title": "Sunflower Stand Count Computer Vision: image and video processing code",
+  "description": "Python scripts and PBS job files for a study of early-stage sunflower (Helianthus annuus) stand count estimation with object detection models. Includes conversion of camera RAW images to JPEG, import of images into Roboflow, cropping of tractor-mounted field video to single plots, region of interest masking, and extraction of unique tracked single and double plant counts from model output for four models at three field locations and two growth stages.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    { "name": "DeValk, Emily M.", "affiliation": "North Dakota State University, Fargo, ND, USA", "orcid": "0000-0003-2515-7461" },
+    { "name": "Ram, Billy G.", "affiliation": "Southern Illinois University Carbondale, Carbondale, IL, USA", "orcid": "0000-0001-7591-0023" },
+    { "name": "Sun, Xin", "affiliation": "North Dakota State University, Fargo, ND, USA", "orcid": "0000-0002-0658-7522" },
+    { "name": "Hulke, Brent S.", "affiliation": "North Dakota State University, Fargo, ND, USA; University of Colorado, Boulder, CO, USA", "orcid": "0000-0001-5380-0827" }
+  ],
+  "keywords": ["sunflower", "Helianthus annuus", "stand count", "object detection", "computer vision", "plant growth", "model testing"]
+}

@@ -1,0 +1,17 @@
+#!/bin/bash
+#PBS -W group_list=x-ccast-prj-hulke
+#PBS -q beta 
+#PBS -l select=1:ncpus=20:mem=1208GB
+#PBS -l walltime=168:00:00
+#PBS -W group_list=x-ccast-prj-hulke
+#PBS -N split_MV4
+
+
+cd /mmfs1/projects/brent.hulke/PhenotypeImages/Video/Output
+
+source /mmfs1/home/emily.devalk/miniconda3/etc/profile.d/conda.sh
+conda activate my_env 
+
+
+
+python /mmfs1/projects/brent.hulke/PhenotypeImages/Video/splitMV4.py

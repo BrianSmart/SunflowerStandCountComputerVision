@@ -1,0 +1,38 @@
+#!/bin/bash
+#PBS -q default
+#PBS -N CR2toJPG_Python
+#PBS -l select=1:ncpus=47:mem=100gb
+#PBS -l walltime=168:00:00
+#PBS -W group_list=x-ccast-prj-hulke
+#PBS -j oe
+
+# Make environment
+#python -m venv ~/cr2_convert_env
+#source ~/cr2_convert_env/bin/activate
+#pip install rawpy pillow imageio
+
+# Activate the Python virtual environment
+source ~/cr2_convert_env/bin/activate
+
+# Change to the directory where the script was submitted from
+cd $PBS_O_WORKDIR
+
+# Create a list of files
+find . -type f -name "*.CR2" > cr2_files.txt
+
+# Get total number of files
+total_files=$(wc -l < cr2_files.txt)
+
+echo "Total CR2 files found: $total_files"
+
+# Process files using all 47 CPU threads
+cat cr2_files.txt | xargs -P 47 -I {} python convert_cr2.py {}
+
+# Count converted files
+converted=$(find . -type f -name "*.JPG" | wc -l)
+echo "Total files converted: $converted"
+
+# Verify preservation of original files
+original=$(find . -type f -name "*.CR2" | wc -l)
+echo "Original CR2 files: $original"
+echo "New JPG files: $converted"

@@ -1,0 +1,16 @@
+#!/bin/bash
+#PBS -W group_list=x-ccast-prj-hulke
+#PBS -q default
+#PBS -l select=1:ncpus=20:mem=120GB
+#PBS -l walltime=168:00:00
+#PBS -W group_list=x-ccast-prj-hulke
+#PBS -N roipv4
+
+
+cd /mmfs1/projects/brent.hulke/PhenotypeImages/Video/Output/pierre_v4
+
+source /mmfs1/home/emily.devalk/miniconda3/etc/profile.d/conda.sh
+conda activate my_env 
+
+
+python /mmfs1/projects/brent.hulke/PhenotypeImages/Video/Output/pierre_v4/pv4_center_ROI.py
