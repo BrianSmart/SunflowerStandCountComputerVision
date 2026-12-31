@@ -1,5 +1,7 @@
 # Sunflower Stand Count Computer Vision
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25846252.svg)](https://doi.org/10.5281/zenodo.25846252)
+
 Code for:
 
 > **A computer vision framework for early-stage sunflower stand count estimation**
